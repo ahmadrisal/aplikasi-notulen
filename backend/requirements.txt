@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+python-multipart
+openpyxl
+jinja2
+weasyprint
+requests
